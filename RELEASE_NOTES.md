@@ -20,7 +20,7 @@
 
 下载[增强版补丁](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.2/SanitariumEnhanced_CN_v0.3.2_CG-Lock.zip)。退出游戏，按包内清单备份原文件。将 `Sanitarium_Data` 解压至 `Sanitarium.exe` 所在目录，合并并覆盖。启动后选择“简体中文”，开启“影片字幕”和“互动字幕”。
 
-SHA-256　`54f1a009af5a40e116b09d059c6d07053a32f2887e2999cc1801d59ef32a1e1d`
+SHA-256　`967fb887c39a939f0f920844a81e6a580b143aa104587e8e4b19d7ac216351be`
 
 仍在玩 Sanitarium (Legacy) 的玩家请下载[旧版 v1.0.0 补丁](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0)。两个版本不能混用。
 

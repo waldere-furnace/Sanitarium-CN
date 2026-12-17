@@ -1,137 +1,63 @@
-# Sanitarium（疯人院）Steam 版中文补丁
+# Sanitarium Enhanced《疯人院：增强版》Steam 简体中文补丁
 
-Steam 版《Sanitarium》（AppID **284050**）的「覆盖即用」中文整合补丁：全篇中文、长句自动换行、CG 字幕与字体颜色修复、窗口自适应居中、全局倍速（F6/F7/F8）。
+**[下载增强版简体中文补丁 v0.3.2](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.2/SanitariumEnhanced_CN_v0.3.2_CG-Lock.zip)**　·　[发布说明](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/enhanced-v0.3.2)　·　[旧版下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0)
 
-**本仓库不包含游戏本体**，请先自行购买并安装正版。
+剧情文本沿用 **ChinaAVG** 汉化组的译文。**章节标题和图鉴由 AI 翻译**，包括 84 份人物档案和美术图鉴的章节标题。增强版新增的菜单、手册、成就等文本也由 AI 补译。
 
-![封面](screenshots/cover.png)
+> **试玩与反馈**　本次增强版汉化只人工试玩了个别章节，尚未完整通关。如果遇到漏译、显示异常或卡关等问题，欢迎在 [B 站视频评论区](https://www.bilibili.com/video/BV1VApE6YEx3/) 留言，或在 [GitHub Issues](https://github.com/waldere-furnace/Sanitarium-CN/issues) 联系我。请尽量附上游戏版本、所在章节和复现步骤。
 
-| 实机：中文对白 | 实机：中文界面 |
-| --- | --- |
-| ![中文对白](screenshots/game-20261011190454_1.jpg) | ![中文界面](screenshots/game-20261011190559_1.jpg) |
-演示视频：https://www.bilibili.com/video/BV1VApE6YEx3/
-## 下载
+适配 **Steam Windows 64 位 · AppID 4980620 · Build 27431776**。安装前请确认游戏版本。两个版本的补丁不能混用。
 
-仓库地址：https://github.com/waldere-furnace/Sanitarium-CN
+| Steam 库中的名称 | 补丁 | 如何辨认 |
+| --- | --- | --- |
+| [Sanitarium Enhanced](https://store.steampowered.com/app/4980620/) | [增强版 v0.3.2](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.2/SanitariumEnhanced_CN_v0.3.2_CG-Lock.zip) | 根目录有 `Sanitarium.exe` 和 `Sanitarium_Data` |
+| [Sanitarium (Legacy)](https://store.steampowered.com/app/284050/) | [旧版 v1.0.0 下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0) | 根目录有 `Asylum.exe`，文本在 `Data\EN` |
 
-- 本仓库 ：https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0
-- 网盘备份：
-  - 百度网盘：https://pan.baidu.com/s/1M1qIW77FQsJHLwvRldwaDA?pwd=ptmu 提取码 `ptmu`
-  - 夸克网盘：https://pan.quark.cn/s/f20b3cb0443a?pwd=fsJs 提取码 `fsJs`
+## 安装增强版补丁
 
-## 安装
+1. 退出游戏，在 Steam 库中右键游戏，选择“管理 → 浏览本地文件”。
+2. 按压缩包内 `Original-SHA256.txt` 的清单，把将要覆盖的 12 个原文件备份到游戏目录外。
+3. 将压缩包内的 `Sanitarium_Data` 解压到 `Sanitarium.exe` 所在文件夹，合并文件夹并覆盖同名文件。不要再套一层 `Sanitarium_Data`。
+4. 启动游戏，语言选“简体中文”，在文本选项里开启“影片字幕”和“互动字幕”。补丁使用原英文槽位。
 
-1. 关闭 Steam 与游戏。
-2. 把 `SanitariumCN.zip` 解压到游戏根目录（例如 `...\steamapps\common\Sanitarium`），提示覆盖时选**覆盖**。
-3. 启动游戏，直接就是中文。
+从增强版汉化 v0.1 至 v0.3.1 升级可直接覆盖。请勿将旧版的 `.asi`、`winmm.dll` 或旧安装脚本用于增强版。
 
-也可以运行 `dist\install.ps1`（可用参数指定游戏路径）。安装前建议备份 `Data\EN\RES.000` 与 `winmm.dll`，方便随时还原成原版。
+要卸载，请恢复同版本备份，或在 Steam 中验证游戏文件完整性。验证也会还原其他被修改的游戏文件。游戏更新后请先确认补丁兼容性。
 
-存档在 `%APPDATA%\DotEmu\Sanitarium\SAVES\EN`，不受本补丁影响。
+## 官方增强版改了什么
 
-## 卸载
+- 游戏本体新增**跑步**和**交互标识**。按住 Shift 可以跑步，开启互动提示可以高亮可交互物件。另有手柄支持、按键重绑定、自动存档与对白跳过选项。
+- 支持宽屏、画面滤镜及过场扫描线。大宅和虫巢的个别房间只有 640 像素宽，即使启用宽屏，引擎也会收窄这些房间的视野。
+- 新增人物档案、美术图鉴、配乐和开发资料等附加内容。
 
-运行 `dist\uninstall.ps1`，或手动删除：
+详见 [Steam 商店介绍](https://store.steampowered.com/app/4980620/) 和 [开发团队更新说明](https://steamcommunity.com/app/4980620/discussions/0/569305282187113896/)。
 
-```
-winmm.dll
-SanitariumCN.asi
-SanitariumInput.asi
-SanitariumWindow.asi
-SanitariumSpeed.asi
-cjk_glyphs_12.bin
-cjk_glyphs_16.bin
-sanitarium_cfg.txt
-```
+## 中文补丁做了什么
 
-并还原安装前备份的 `Data\EN\RES.000` 与 `winmm.dll`。
+- **正文与字幕**　沿用 ChinaAVG 译文，适配增强版文本编号和过场字幕分段，统一中文标点，重译 13 个章节标题，按增强版目录编号。中文用仿宋，保留游戏原有文字配色。
+- **界面和附加内容**　翻译主菜单、设置、操作提示、游戏手册、成就与影片列表，补齐 84 份人物档案、32 个曲名和 13 个图鉴章节标题。保留正常解锁条件。
+- **英文谜题**　第一章文件柜里的 Key 显示为“钥匙”。后续解谜保留英文单词和首字母。把鼠标移到三块黑板的上沿即可查看中文全文，移开恢复英文。
+- **移动速度**　补丁在官方跑步功能的基础上加快了走路速度。现在普通走路相当于增强版原来的跑步速度，按住 Shift 或手柄跑步键可达到原跑速的 1.5 倍。动画、对白和剧情计时保持原速。旧版 F6 至 F8 全局倍速不适用于增强版。
+- **影片防误触**　原生播放器中所有影片都受保护，包括编号 0。鼠标左键不会跳过，空格仍可跳过。普通对白由游戏的“允许跳过所有对白”选项控制。
 
-## 补丁包含什么
+## 使用范围
 
-- 全篇中文：剧情对白、NPC 对白与选项、物件交互文本、菜单、读档界面、章节标题；
-- 长中文自动换行，不重复、不压头像；标点规范化为全角（，。！？—……“”《》）；
-- NPC 对白、对白选项、物件交互的字号修复；
-- 过场 CG 字幕排版、`《幻音》` 之类发言标签、省略号修复；
-- CG 鼠标跳过保护：除每次启动最先播放的那段商标/Logo CG 外，其余 CG（含进入 CG 前的准备动画）不会被鼠标误跳过，键盘跳过仍然可用；
-- 窗口尺寸与自动居中：窗口过大时按 4:3 缩小并居中，避免标题栏和游戏顶部选项卡跑出屏幕；
-- 全局倍速 F6/F7/F8（默认关闭，状态自动保存）。
+保留英语配音、制作人员原名和解谜所需英文。原画、扫描件及影片画面中直接绘入的外文未做图像汉化。补丁不含存档，不改变成就记录。旧版存档需要转换，直接复制可能无法读取或导致场景卡住。
 
-## 操作
+增强版压缩包 SHA-256　`54f1a009af5a40e116b09d059c6d07053a32f2887e2999cc1801d59ef32a1e1d`
 
-| 按键 | 作用 |
-| --- | --- |
-| `F6` | 开启/关闭全局倍速。默认关闭；首次开启若当前倍速为 1 会自动设为 2x，之后每次按 F6 记住开/关状态 |
-| `F7` | 降低倍速（1–9） |
-| `F8` | 提高倍速（1–9） |
+## 旧版补丁留档
 
-倍速与开关状态写在 `sanitarium_cfg.txt`：
+[旧版 Steam 商店页](https://store.steampowered.com/app/284050/) 已标明停止销售。已拥有旧版的玩家仍可使用以下资源。仓库里的 `SanitariumCN`、`dist` 和旧安装脚本适用于 Legacy。
 
-```ini
-AnimationSpeed=2
-AnimationSpeedEnabled=0
-AnimationSpeedToggleKey=F6
-AnimationSpeedDecreaseKey=F7
-AnimationSpeedIncreaseKey=F8
-```
+- [GitHub 旧版 v1.0.0](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0) · [直接下载 SanitariumCN.zip](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/v1.0.0/SanitariumCN.zip)
+- [百度网盘](https://pan.baidu.com/s/1M1qIW77FQsJHLwvRldwaDA?pwd=ptmu)（提取码 `ptmu`） · [夸克网盘](https://pan.quark.cn/s/f20b3cb0443a?pwd=fsJs)（提取码 `fsJs`）
+- [旧版安装与操作说明](https://github.com/waldere-furnace/Sanitarium-CN/blob/v1.0.0/README.md) · [旧版演示视频](https://www.bilibili.com/video/BV1VApE6YEx3/)
 
-`AnimationSpeedEnabled=0` 表示本次启动不开启倍速，按 F6 后写回 `1`，再按一次写回 `0`。
+## 署名
 
-## 窗口设置
+原中文译文来自 **ChinaAVG**。技术绿色由 habit、Shane007 完成，翻译工具由 Alexfont 提供。XQ、Jin、Neo、CaesarZX 翻译，CaesarZX 整理，Neo、XQ 校对，Bro.ichi 润色。
 
-```ini
-WindowWidth=1280
-WindowHeight=960
-WindowResizable=0
-Borderless=0
-```
+增强版补译、程序适配与测试使用了 Codex 辅助。旧版补丁的程序参考、工具与署名见旧版说明。
 
-目标尺寸超过桌面工作区时会自动按 4:3 等比缩小并居中。
-
-## 已验证
-
-- 完整体验通关一次（第 1–13 章），无卡死、无文字缺失；
-- 长中文自动换行正常，不重复绘制、不压头像；
-- 各字体颜色与游戏原版一致：主菜单金色、第一/二章蓝色、第八章 NPC 对白绿色、最终章主角蓝色等；实现方式是按字体自身字形的「调色板槽位」取墨色，游戏换场景/换文字颜色时自动跟随，同一句内不会出现混色；
-- 主菜单、读档界面、NPC 选项页、物件交互文字、CG 字幕均正常；
-- F6/F7/F8 倍速与设置持久化正常；
-- 非开场 CG 鼠标锁 + 键盘跳过正常。
-
-## 已知限制
-
-- 倍速是**全局**加速，动画播放速度同样会变快，观感可能不自然；目前没有「只加速主角移动」的模式。
-- `Fullscreen` 为游戏原生选项，保持 4:3 画面，不做宽屏拉伸（拉伸会变形，扩展视野需要重写内部渲染，风险过高）。
-- 后续如果游戏本体更新替换了 `RES.000` 或字体资源，补丁可能需要同步更新。
-
-## 解密未汉化（重要）
-
-游戏中关于「英文」的解谜：
-
-- 三块黑板（资源 1068–1075）。
-
-这些内容**刻意保留英文原文**，翻译成中文会导致谜题无法解开。其余对白、菜单和普通 UI 全部是中文。卡关时再看包内 **`README.txt` 里的中英对照**（含剧透警示）。
-
-## 署名与来源
-
-- 中文译文来源：**chinaavg**
-- 汉化人员名单：
-  - 技术绿色：habit、Shane007
-  - 翻译工具：Alexfont
-  - 文本翻译：XQ、Jin、Neo、CaesarZX
-  - 文本整理：CaesarZX
-  - 文本校对：Neo、XQ
-  - 文本润色：Bro.ichi
-- 倍速/语言补丁参考：Sanitarium Steam Language Patch v1.1（来源页 https://github.com/Deledrius/scummvm-asylum ，上游 readme 标注参考 alxpnv 的 https://github.com/alxpnv/scummvm-asylum ）。上游说明其代码实现与功能优化借助 AI（ChatGPT）完成；本整合包的汉化与加速整合为独立重实现。
-- ASI 载入器：Ultimate ASI Loader（ThirteenAG，MIT License）。
-
-## 注意事项
-
-- **杀软误报**：补丁通过 `winmm.dll`（Ultimate ASI Loader）加载 `*.asi`，这是 ASI 系列补丁的通用做法，个别杀毒软件会误报；本补丁不改动 `Asylum.exe`，如遇拦截请加白名单。
-- **Steam「校验游戏文件完整性」**：本补丁替换了文本资源 `Data\EN\RES.000`（安装脚本会自动备份为 `RES.000.sanitarium-cn.bak`）。校验完整性会把它还原成英文，重新运行 `install.ps1` 或再覆盖一次 `Data\EN\RES.000` 即可恢复中文。
-
-## AI 辅助说明
-
-本补丁程序的代码实现、逆向分析与调试借助 AI 编程代理（Codex + DeepSeek V4 Flash）完成，具体包括 `SanitariumCN.asi`（字库挂钩、换行排版、标点规范化、字体颜色解析）、`SanitariumInput.asi`（CG 鼠标锁）、`SanitariumWindow.asi`（窗口与居中）、`SanitariumSpeed.asi`（倍速），以及中文 8bpp 字形包与文本表的生成/改写。中文译文沿用 chinaavg 的汉化文本（非本次生成）；功能由人工在游戏内逐章验证。
-
-## 免责声明
-
-本补丁为爱好者非商业整合，**不包含游戏本体**，请勿重新打包分发游戏文件。游戏本体版权归原权利人（DotEmu / ASC Games 等）所有，原始中文译文版权归 chinaavg 及译者所有；本仓库仅提供安装用补丁与说明。如有侵权，请联系删除。
+本项目为非商业爱好者补丁，需要已安装的正版游戏。游戏与原译文的权利归各自权利人所有。

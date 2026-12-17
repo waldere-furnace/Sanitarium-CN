@@ -4,7 +4,7 @@
 
 剧情文本沿用 **ChinaAVG** 汉化组的译文。**章节标题和图鉴由 AI 翻译**。
 
-> **试玩与反馈**　本次增强版汉化只人工试玩了个别章节，尚未完整通关。如果遇到漏译、显示异常或卡关等问题，欢迎在 [B 站视频评论区](https://www.bilibili.com/video/BV1VApE6YEx3/) 留言，或在 [GitHub Issues](https://github.com/waldere-furnace/Sanitarium-CN/issues) 联系我。请尽量附上游戏版本、所在章节和复现步骤。
+> **试玩与反馈**　本次增强版汉化只人工试玩了个别章节，尚未完整通关。如果遇到漏译、显示异常或卡关等问题，欢迎在 [B 站视频评论区](https://www.bilibili.com/video/BV1d4mZzdEgd/) 留言，或在 [GitHub Issues](https://github.com/waldere-furnace/Sanitarium-CN/issues) 联系我。请尽量附上游戏版本、所在章节和复现步骤。
 
 适配 **Steam Windows 64 位 · AppID 4980620 · Build 27431776**。安装前请确认游戏版本。
 

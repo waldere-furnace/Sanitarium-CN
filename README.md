@@ -1,6 +1,6 @@
 # Sanitarium Enhanced《疯人院：增强版》Steam 简体中文补丁
 
-**[下载增强版简体中文补丁 v0.3.3](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3_CG-Lock.zip)**　·　[发布说明](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/enhanced-v0.3.3)　·　[旧版下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0)
+**[下载增强版完整汉化补丁 v0.3.3（已含字体设置）](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3.zip)**　·　[发布说明](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/enhanced-v0.3.3)　·　[旧版下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0)
 
 剧情文本沿用 **ChinaAVG** 汉化组的译文。**章节标题和图鉴由 AI 翻译**。
 
@@ -10,7 +10,7 @@
 
 | Steam 库中的名称 | 补丁 | 如何辨认 |
 | --- | --- | --- |
-| [Sanitarium Enhanced](https://store.steampowered.com/app/4980620/) | [增强版 v0.3.3](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3_CG-Lock.zip) | 根目录有 `Sanitarium.exe` 和 `Sanitarium_Data` |
+| [Sanitarium Enhanced](https://store.steampowered.com/app/4980620/) | [增强版 v0.3.3](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3.zip) | 根目录有 `Sanitarium.exe` 和 `Sanitarium_Data` |
 | [Sanitarium (Legacy)](https://store.steampowered.com/app/284050/) | [旧版 v1.0.0 下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0) | 根目录有 `Asylum.exe`，文本在 `Data\EN` |
 
 ## 安装增强版补丁

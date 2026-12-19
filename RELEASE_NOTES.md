@@ -18,11 +18,11 @@
 
 ### 安装
 
-下载[增强版补丁](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3_CG-Lock.zip)。退出游戏，按包内清单备份原文件。将 `Sanitarium_Data` 解压至 `Sanitarium.exe` 所在目录，合并并覆盖。启动后选择“简体中文”，开启“影片字幕”和“互动字幕”。
+下载[增强版完整补丁（已含字体设置）](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3.zip)。退出游戏，按包内清单备份原文件。将 `Sanitarium_Data` 解压至 `Sanitarium.exe` 所在目录，合并并覆盖。启动后选择“简体中文”，开启“影片字幕”和“互动字幕”。
 
 **字体设置**　完整补丁默认使用黑体。将“中文字体设置.exe”放到 Sanitarium.exe 所在目录，退出游戏后运行，选好字体并点击“应用字体”，再启动游戏即可。点击“恢复默认”可切回黑体。 已安装 v0.3.2 的玩家也可以[单独下载字体设置工具](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3_FontSettings.zip)。
 
-完整补丁 SHA-256　`2aa42ef014873bf54708f2fbc6f363affe08c5f2cd1b6fd4c4ddfb12a887e217`
+完整补丁 SHA-256　`8148c4d04dc685195af356eaadd7294bd350a0a268416d8e42206526da81043b`
 
 字体设置工具 ZIP SHA-256　`8246a849db032739009b198dc300cdf2090751c1d1bdfe712339448a7ca94a31`
 

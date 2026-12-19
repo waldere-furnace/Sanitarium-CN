@@ -1,6 +1,6 @@
 # Sanitarium Enhanced《疯人院：增强版》Steam 简体中文补丁
 
-**[下载增强版简体中文补丁 v0.3.2](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.2/SanitariumEnhanced_CN_v0.3.2_CG-Lock.zip)**　·　[发布说明](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/enhanced-v0.3.2)　·　[旧版下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0)
+**[下载增强版简体中文补丁 v0.3.3](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3_CG-Lock.zip)**　·　[发布说明](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/enhanced-v0.3.3)　·　[旧版下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0)
 
 剧情文本沿用 **ChinaAVG** 汉化组的译文。**章节标题和图鉴由 AI 翻译**。
 
@@ -10,7 +10,7 @@
 
 | Steam 库中的名称 | 补丁 | 如何辨认 |
 | --- | --- | --- |
-| [Sanitarium Enhanced](https://store.steampowered.com/app/4980620/) | [增强版 v0.3.2](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.2/SanitariumEnhanced_CN_v0.3.2_CG-Lock.zip) | 根目录有 `Sanitarium.exe` 和 `Sanitarium_Data` |
+| [Sanitarium Enhanced](https://store.steampowered.com/app/4980620/) | [增强版 v0.3.3](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3_CG-Lock.zip) | 根目录有 `Sanitarium.exe` 和 `Sanitarium_Data` |
 | [Sanitarium (Legacy)](https://store.steampowered.com/app/284050/) | [旧版 v1.0.0 下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0) | 根目录有 `Asylum.exe`，文本在 `Data\EN` |
 
 ## 安装增强版补丁
@@ -20,7 +20,7 @@
 3. 将压缩包内的 `Sanitarium_Data` 解压到 `Sanitarium.exe` 所在文件夹，合并文件夹并覆盖同名文件。不要再套一层 `Sanitarium_Data`。
 4. 启动游戏，语言选“简体中文”，在文本选项里开启“影片字幕”和“互动字幕”。补丁使用原英文槽位。
 
-**字体设置**　完整补丁默认使用黑体。将“中文字体设置.exe”放到 Sanitarium.exe 所在目录，退出游戏后运行，选好字体并点击“应用字体”，再启动游戏即可。点击“恢复默认”可切回黑体。 已安装 v0.3.2 的玩家也可以[单独下载字体设置工具](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.2/SanitariumEnhanced_CN_v0.3.2_FontSettings.zip)。
+**字体设置**　完整补丁默认使用黑体。将“中文字体设置.exe”放到 Sanitarium.exe 所在目录，退出游戏后运行，选好字体并点击“应用字体”，再启动游戏即可。点击“恢复默认”可切回黑体。 已安装 v0.3.2 的玩家也可以[单独下载字体设置工具](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3_FontSettings.zip)。
 
 要卸载，请恢复同版本备份，或在 Steam 中验证游戏文件完整性。验证也会还原其他被修改的游戏文件。游戏更新后请先确认补丁兼容性。
 

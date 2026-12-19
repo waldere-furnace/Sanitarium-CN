@@ -1,6 +1,6 @@
 # Sanitarium Enhanced《疯人院：增强版》Steam 简体中文补丁
 
-**[下载增强版完整汉化补丁 v0.3.3（已含字体设置）](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.3/SanitariumEnhanced_CN_v0.3.3.zip)**　·　[发布说明](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/enhanced-v0.3.3)　·　[旧版下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0)
+**[下载增强版完整汉化补丁 v0.3.3](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/)**　·　[旧版下载](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0)
 
 剧情文本沿用 **ChinaAVG** 汉化组的译文。**章节标题和图鉴由 AI 翻译**。
 

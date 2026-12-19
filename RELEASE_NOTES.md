@@ -13,14 +13,18 @@
 增强版游戏本体新增了跑步和交互标识，可高亮显示能互动的物件。汉化补丁在此基础上加快了走路速度。普通走路相当于增强版原来的跑步速度，按住 Shift 或手柄跑步键可达到原跑速的 1.5 倍。动画、对白和剧情计时保持原速。
 
 - **官方增强版**还加入了手柄支持、按键重绑定、自动存档、宽屏显示和附加内容。详见[开发团队更新说明](https://steamcommunity.com/app/4980620/discussions/0/569305282187113896/)。
-- **汉化补丁**适配了增强版的对白、字幕和界面，修复了手册字库并统一中文标点。使用仿宋，沿用原版文字配色。三块黑板保留英文，鼠标移到上沿即可查看中文。原生播放器中的影片均有鼠标左键防误触保护，按空格可跳过。
+- **汉化补丁**适配了增强版的对白、字幕和界面，修复了手册字库并统一中文标点。默认使用黑体，沿用原版文字配色。三块黑板保留英文，鼠标移到上沿即可查看中文。原生播放器中的影片均有鼠标左键防误触保护，按空格可跳过。
 - 本包保留原有图鉴解锁条件，不含存档。原画和扫描件里直接绘入的外文及英语配音保持原样。
 
 ### 安装
 
 下载[增强版补丁](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.2/SanitariumEnhanced_CN_v0.3.2_CG-Lock.zip)。退出游戏，按包内清单备份原文件。将 `Sanitarium_Data` 解压至 `Sanitarium.exe` 所在目录，合并并覆盖。启动后选择“简体中文”，开启“影片字幕”和“互动字幕”。
 
-SHA-256　`967fb887c39a939f0f920844a81e6a580b143aa104587e8e4b19d7ac216351be`
+**字体设置**　完整补丁默认使用黑体。将“中文字体设置.exe”放到 Sanitarium.exe 所在目录，退出游戏后运行，选好字体并点击“应用字体”，再启动游戏即可。点击“恢复默认”可切回黑体。 已安装 v0.3.2 的玩家也可以[单独下载字体设置工具](https://github.com/waldere-furnace/Sanitarium-CN/releases/download/enhanced-v0.3.2/SanitariumEnhanced_CN_v0.3.2_FontSettings.zip)。
+
+完整补丁 SHA-256　`5d027d997318bff847b8d449fea6b63af589fb2c5395cbece30680506dc5ee1a`
+
+字体设置工具 ZIP SHA-256　`5df80eef3abaac9f8fff0ae10ee5a84678db68ff585e133abe19922918321c7f`
 
 仍在玩 Sanitarium (Legacy) 的玩家请下载[旧版 v1.0.0 补丁](https://github.com/waldere-furnace/Sanitarium-CN/releases/tag/v1.0.0)。两个版本不能混用。
 
